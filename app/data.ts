@@ -2,7 +2,7 @@ type Project = {
   name: string
   description: string
   link: string
-  logo: string
+  logo?: string
   id: string
 }
 
@@ -32,7 +32,6 @@ export const PROJECTS: Project[] = [
     name: 'Solve Again',
     description: 'Re-solve coding problems with spaced repetition.',
     link: 'https://cadence.wananiadib.com',
-    logo: '/projects/solve-again.svg',
     id: 'solveagain',
   },
   {

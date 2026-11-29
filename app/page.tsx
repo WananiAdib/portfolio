@@ -30,7 +30,14 @@ export default function Personal() {
                     rel="noopener noreferrer"
                     className={styles.project}
                   >
-                    <Image src={project.logo} alt="" width={32} height={32} />
+                    {project.logo ? (
+                      <Image src={project.logo} alt="" width={32} height={32} />
+                    ) : (
+                      <span
+                        className={styles.projectPlaceholder}
+                        aria-hidden="true"
+                      />
+                    )}
                     <span className={styles.projectText}>
                       <span className={styles.projectTitle}>
                         {project.name}

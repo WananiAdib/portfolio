@@ -13,14 +13,14 @@ Open http://localhost:3000. Run `npx tsc --noEmit` for type checking and `npm ru
 
 ## Add projects
 
-Edit `PROJECTS` in `app/data.ts` and put the project logos in `public/projects/`. Each row links to the project and shows its logo, name, and description.
+Edit `PROJECTS` in `app/data.ts` and put any project logos in `public/projects/`. Rows without a logo show a placeholder.
 
 ```ts
 {
   id: 'my-project',
   name: 'My project',
   link: 'https://example.com',
-  logo: '/projects/my-project.svg',
+  logo: '/projects/my-project.svg', // optional
   description: 'What it does.',
 }
 ```
