@@ -34,6 +34,12 @@ export const PROJECTS: Project[] = [
     status: 'In progress',
     id: 'solveagain',
   },
+  {
+    name: 'Tifin',
+    description: 'An English-language reader for learning Tarifit.',
+    link: 'https://tifin.wananiadib.com',
+    id: 'tifin',
+  },
 ]
 
 export const WORK_EXPERIENCE: WorkExperience[] = [
