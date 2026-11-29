@@ -13,15 +13,15 @@ Open http://localhost:3000. Run `npx tsc --noEmit` for type checking and `npm ru
 
 ## Add projects
 
-Edit `PROJECTS` in `app/data.ts`. SolveAgain is the first entry, linked to https://cadence.wananiadib.com and marked “In progress”. Add new entries as you work on them:
+Edit `PROJECTS` in `app/data.ts` and put any project logos in `public/projects/`. Rows without a logo show a placeholder.
 
 ```ts
 {
   id: 'my-project',
   name: 'My project',
   link: 'https://example.com',
-  status: 'In progress', // optional
-  description: 'What it does.', // optional
+  logo: '/projects/my-project.svg', // optional
+  description: 'What it does.',
 }
 ```
 

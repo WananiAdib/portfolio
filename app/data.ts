@@ -1,8 +1,8 @@
 type Project = {
   name: string
-  description?: string
+  description: string
   link: string
-  status?: string
+  logo?: string
   id: string
 }
 
@@ -29,15 +29,16 @@ type SocialLink = {
 
 export const PROJECTS: Project[] = [
   {
-    name: 'SolveAgain',
+    name: 'Solve Again',
+    description: 'Re-solve coding problems with spaced repetition.',
     link: 'https://cadence.wananiadib.com',
-    status: 'In progress',
     id: 'solveagain',
   },
   {
     name: 'Tifin',
-    description: 'An English-language reader for learning Tarifit.',
+    description: 'Tarifit lessons and exercises adapted into English.',
     link: 'https://tifin.wananiadib.com',
+    logo: '/projects/tifin.svg',
     id: 'tifin',
   },
 ]
