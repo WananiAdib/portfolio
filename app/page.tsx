@@ -1,3 +1,4 @@
+import Image from 'next/image'
 import Link from 'next/link'
 import { ArrowUpRight } from 'lucide-react'
 import {
@@ -29,37 +30,20 @@ export default function Personal() {
                     rel="noopener noreferrer"
                     className={styles.project}
                   >
-                    <span className={styles.projectTitle}>
-                      {project.name}
-                      <ArrowUpRight size={13} aria-hidden="true" />
+                    <Image src={project.logo} alt="" width={32} height={32} />
+                    <span className={styles.projectText}>
+                      <span className={styles.projectTitle}>
+                        {project.name}
+                        <ArrowUpRight size={13} aria-hidden="true" />
+                      </span>
+                      <span className={styles.projectDescription}>
+                        {project.description}
+                      </span>
                     </span>
-                    {project.status && (
-                      <span className={styles.status}>{project.status}</span>
-                    )}
                   </a>
-                  {project.description && (
-                    <p className={styles.projectDescription}>
-                      {project.description}
-                    </p>
-                  )}
                 </li>
               ))}
             </ul>
-          </section>
-          <section aria-labelledby="writing-heading" id="writing">
-            <h2 id="writing-heading">Writing</h2>
-            {BLOG_POSTS.length ? (
-              <ul className={styles.posts}>
-                {BLOG_POSTS.map((post) => (
-                  <li key={post.uid}>
-                    <Link href={post.link}>{post.title}</Link>
-                    <p>{post.description}</p>
-                  </li>
-                ))}
-              </ul>
-            ) : (
-              <p className={styles.muted}>Coming soon.</p>
-            )}
           </section>
           <section aria-labelledby="experience-heading" id="experience">
             <h2 id="experience-heading">Experience</h2>
@@ -78,7 +62,7 @@ export default function Personal() {
             </ol>
           </section>
         </div>
-        <aside className={styles.secondary} aria-label="Links and background">
+        <aside className={styles.secondary} aria-label="More about Adib">
           <section aria-labelledby="elsewhere-heading">
             <h2 id="elsewhere-heading">Elsewhere</h2>
             <ul className={styles.links}>
@@ -102,6 +86,21 @@ export default function Personal() {
             <p className={styles.background}>
               A global perspective across the UK, USA, and China.
             </p>
+          </section>
+          <section aria-labelledby="writing-heading" id="writing">
+            <h2 id="writing-heading">Writing</h2>
+            {BLOG_POSTS.length ? (
+              <ul className={styles.posts}>
+                {BLOG_POSTS.map((post) => (
+                  <li key={post.uid}>
+                    <Link href={post.link}>{post.title}</Link>
+                    <p>{post.description}</p>
+                  </li>
+                ))}
+              </ul>
+            ) : (
+              <p className={styles.muted}>Coming soon.</p>
+            )}
           </section>
         </aside>
       </div>

@@ -1,6 +1,6 @@
 .header {
   display: flex;
-  margin-bottom: 38px;
+  margin-bottom: 28px;
 }
 .identity {
   display: inline-flex;
@@ -49,6 +49,6 @@
     font-size: 17px;
   }
   .header {
-    margin-bottom: 32px;
+    margin-bottom: 24px;
   }
 }

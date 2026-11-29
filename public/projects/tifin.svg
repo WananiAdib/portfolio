@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" fill="none">
+  <rect width="96" height="96" rx="24" fill="#263c36"/>
+  <!-- Tifinagh yaz (ⵣ), outlined from Noto Sans Tifinagh (SIL OFL 1.1). -->
+  <path fill="#faf9f5" transform="translate(17.56 76.56) scale(.08 -.08)" d="M50 0Q68 122 143 200Q218 278 336 291V423Q218 436 143 514Q68 592 50 714H140Q155 626 202.5 570Q250 514 336 503V714H425V503Q511 515 558.5 570.5Q606 626 621 714H711Q693 592 617.5 514.5Q542 437 425 423V291Q542 277 617.5 199.5Q693 122 711 0H621Q606 88 558.5 143.5Q511 199 425 211V0H336V211Q250 200 202.5 144Q155 88 140 0Z"/>
+</svg>

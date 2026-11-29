@@ -44,7 +44,7 @@ export default function RootLayout({
           defaultTheme="system"
         >
           <div className="flex min-h-screen w-full flex-col font-[family-name:var(--font-geist)]">
-            <div className="relative mx-auto w-full max-w-screen-sm flex-1 px-6 pt-16 pb-6 sm:pt-20">
+            <div className="relative mx-auto w-full max-w-screen-sm flex-1 px-6 pt-10 pb-4 sm:pt-14">
               <Header />
               {children}
               <Footer />

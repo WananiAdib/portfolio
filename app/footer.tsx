@@ -67,7 +67,7 @@ function ThemeSwitch() {
 
 export function Footer() {
   return (
-    <footer className="mt-14 border-t border-zinc-200 px-0 py-4 dark:border-zinc-800">
+    <footer className="mt-7 border-t border-zinc-200 py-3 dark:border-zinc-800">
       <div className="flex items-center justify-between">
         <span className="text-[11px] text-zinc-500 dark:text-zinc-400">
           © {new Date().getFullYear()} Adib El Ounani
